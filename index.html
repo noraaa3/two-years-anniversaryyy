@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>2 YEARS</title>
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="c" width="960" height="540"></canvas>
+  <div id="touch" hidden>
+    <div class="pad left">
+      <button data-k="left" class="b">&lt;</button>
+      <button data-k="right" class="b">&gt;</button>
+      <button data-k="up" class="b">UP</button>
+      <button data-k="block" class="b">GRD</button>
+    </div>
+    <div class="pad right">
+      <button data-k="punch" class="b">HIT</button>
+      <button data-k="spin" class="b">SPIN</button>
+      <button data-k="special" class="b">LUV</button>
+      <button data-k="fart" class="b">FART</button>
+    </div>
+    <button id="tpause" class="b">II</button>
+  </div>
+  <div id="card">
+    <div id="scroll"><div id="letter"></div></div>
+    <div id="hint">SCROLL</div>
+  </div>
+</div>
+<div id="rotate">TURN YOUR PHONE SIDEWAYS</div>
+<script src="config.js"></script>
+<script src="anims.js"></script>
+<script src="audio.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
